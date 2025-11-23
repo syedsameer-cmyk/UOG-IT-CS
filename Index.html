@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>University of Gujrat Alert</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    color: red;
+    font-family: monospace;
+    font-size: 18px;
+    overflow: hidden;
+}
+#text {
+    white-space: pre-wrap;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+<div id="text"></div>
+
+<script>
+let msg = `
+⚠ UNIVERSITY OF GUJRAT ALERT ⚠
+
+Unauthorized access detected...
+Scanning files...
+Critical system breach!
+Encrypting files...
+Sending data to server...
+
+Device shutting down in 10 seconds...
+10...
+9...
+8...
+7...
+6...
+5...
+4...
+3...
+2...
+1...
+
+😈 Relax, this is JUST A PRANK 😆
+`;
+
+let i = 0;
+function typeEffect() {
+    if(i < msg.length){
+        document.getElementById("text").innerHTML += msg.charAt(i);
+        i++;
+        setTimeout(typeEffect, 40);
+    }
+}
+
+typeEffect();
+</script>
+</body>
+</html>
